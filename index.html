@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ブロック崩し | NEON BREAKER</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hud">
+      <div class="hud-brand">
+        <span class="badge">ARCADE</span>
+        <h1>NEON BREAKER</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="label">SCORE</span>
+          <span id="score" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">HIGH</span>
+          <span id="highScore" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">STAGE</span>
+          <span id="stage" class="value">1</span>
+        </div>
+        <div class="stat">
+          <span class="label">LIVES</span>
+          <span id="lives" class="value lives-dots">●●●</span>
+        </div>
+      </div>
+      <div class="hud-actions">
+        <button id="pauseBtn" class="icon-btn" title="一時停止 (P)">⏸</button>
+        <button id="soundBtn" class="icon-btn" title="サウンド切替 (M)">🔊</button>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+      <div id="overlay" class="overlay visible">
+        <div class="overlay-card">
+          <p id="overlayEyebrow" class="eyebrow">BLOCK BREAKER</p>
+          <h2 id="overlayTitle">ブロック崩し</h2>
+          <p id="overlayDesc" class="desc">
+            パドルを操作してすべてのブロックを壊そう！<br />
+            マウス / タッチ または <strong>← → / A D</strong> で移動、<strong>Space</strong> で発射
+          </p>
+          <div class="powerup-legend">
+            <span class="pill pill-wide">W ワイド</span>
+            <span class="pill pill-multi">M マルチボール</span>
+            <span class="pill pill-slow">S スロー</span>
+            <span class="pill pill-life">+ ライフ+1</span>
+          </div>
+          <button id="startBtn" class="primary-btn">ゲームスタート</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="controls-hint">
+      <span>移動: マウス / タッチ / ← → / A D</span>
+      <span>発射: クリック / Space</span>
+      <span>一時停止: P</span>
+      <span>リスタート: R</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
