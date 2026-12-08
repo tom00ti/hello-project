@@ -1,0 +1,21 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs / Temporary
+*.log
+tmp/
+temp/
+opensearch.xml
+
+# Environment / Dependencies (for future expansion)
+.env
+.env.*
+node_modules/
+dist/
